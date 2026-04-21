@@ -1,0 +1,6 @@
+{
+  "name": "OEE Insight Pro",
+  "description": "Professional OEE (Overall Equipment Effectiveness) dashboard with real-time machine monitoring and shift analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Real-time Analytics", "Production Monitoring", "Machine Performance"]
+}
